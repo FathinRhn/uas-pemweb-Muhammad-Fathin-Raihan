@@ -1,0 +1,190 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap");
+
+/* Main Colors */
+:root {
+    --orange-primary: #D97638;
+    --orange-dark: #B85F2A;
+    --orange-light: #E89760;
+    --cream-bg: #FFF8F0;
+    --text-dark: #2C3E50;
+}
+
+
+body {
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+	background-color: var(--cream-bg);
+	color: var(--text-dark);
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+h1, h2, .navbar-brand {
+  font-family: "Lato", sans-serif;
+  font-weight: bold !important;
+  font-style: normal;
+}
+
+/* Navbar Styles */
+.bg-orange {
+    background-color: var(--orange-primary) !important;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Text Colors */
+.text-orange {
+    color: var(--orange-primary) !important;
+}
+
+/* Button Styles */
+.btn-orange {
+    background-color: var(--orange-primary);
+    border-color: var(--orange-primary);
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-orange:hover {
+    background-color: var(--orange-dark);
+    border-color: var(--orange-dark);
+    color: white;
+    box-shadow: 0 4px 8px rgba(217, 118, 56, 0.3);
+}
+
+/* Search Box */
+.search-box {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.search-box input,
+.search-box select {
+    border: none;
+    padding: 15px 20px;
+}
+
+.search-box input:focus,
+.search-box select:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+.search-box .btn {
+    border-radius: 0;
+    padding: 15px 30px;
+}
+
+/* Transliteration Card */
+.transliteration-card {
+    background: white;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+/* Results Card */
+.results-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Table Styles */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background-color: #F8F9FA;
+    color: var(--text-dark);
+    font-weight: 600;
+    border-bottom: 2px solid var(--orange-primary);
+    padding: 15px;
+}
+
+.table tbody tr {
+    transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #FFF8F0;
+    transform: scale(1.01);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+/* Sanskrit Text Styling */
+.sanskrit-text {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.trans-text {
+    font-style: italic;
+}
+
+.eng-add {
+    font-size: 0.6rem;
+    color: var(--orange-dark);
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.card-header {
+    border-radius: 15px 15px 0 0;
+    padding: 20px;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+}
+
+/* Form Styling */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--orange-primary);
+    box-shadow: 0 0 0 0.2rem rgba(217, 118, 56, 0.25);
+}
+
+/* Alert Styling */
+.alert {
+    border-radius: 10px;
+    border: none;
+}
+
+/* Badge Styling */
+.badge {
+    padding: 6px 12px;
+    font-weight: 500;
+}
+
+.results-card,
+.card {
+    animation: fadeIn 0.5s ease;
+}
+
+@media (max-width: 576px) {
+    .autoscale-table {
+        transform: scale(0.85);
+        transform-origin: top left;
+        width: 118%;
+    }
+}
